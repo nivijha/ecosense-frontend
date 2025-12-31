@@ -1,0 +1,187 @@
+/* ============================= */
+/* ECOSENSE – LIGHT THEME */
+/* ============================= */
+
+:root {
+  --bg-main: #f6fbf7;
+  --bg-card: #ffffff;
+  --bg-sidebar: #ecf7ef;
+
+  --border-soft: rgba(0, 0, 0, 0.08);
+
+  --text-main: #0f172a;
+  --text-muted: #6b7280;
+
+  --accent: #2e7d32;
+  --accent-light: #66bb6a;
+}
+
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: linear-gradient(180deg, #f6fbf7, #eef6f0);
+  color: var(--text-main);
+}
+
+/* ============================= */
+/* LAYOUT */
+/* ============================= */
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1;
+  padding: 32px;
+}
+
+/* ============================= */
+/* SIDEBAR */
+/* ============================= */
+
+.sidebar {
+  width: 240px;
+  background: linear-gradient(180deg, #e8f5e9, #f1faf3);
+  border-right: 1px solid var(--border-soft);
+  padding: 28px 20px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 40px;
+}
+
+.sidebar nav a {
+  display: block;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.sidebar nav a:hover {
+  background: rgba(46, 125, 50, 0.12);
+  color: var(--accent);
+  transform: translateX(4px);
+}
+
+/* ============================= */
+/* HEADINGS */
+/* ============================= */
+
+h1 {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+/* ============================= */
+/* CARDS */
+/* ============================= */
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+}
+
+/* ============================= */
+/* DASHBOARD GRID */
+/* ============================= */
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* ============================= */
+/* METRICS */
+/* ============================= */
+
+.metric-label {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.metric-value {
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* ============================= */
+/* LOGIN */
+/* ============================= */
+
+.login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 380px;
+  background: var(--bg-card);
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid var(--border-soft);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12);
+}
+
+.login-card h2 {
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+
+.login-card input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border-soft);
+  background: #f9fafb;
+}
+
+.login-card input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.login-card a {
+  display: block;
+  text-align: center;
+  background: linear-gradient(135deg, var(--accent), var(--accent-light));
+  color: white;
+  padding: 12px;
+  border-radius: 14px;
+  text-decoration: none;
+  font-weight: 600;
+}
